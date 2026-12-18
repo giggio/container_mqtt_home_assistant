@@ -4,3 +4,4 @@ debug/
 target
 result
 .secrets
+.pre-commit-config.yaml
